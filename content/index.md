@@ -27,6 +27,3 @@ Current work focuses on intangible heritage through emerging technologies. He is
 
  
  - Invited Researcher at NICS (https://www.nics.unicamp.br/)
-
-
-![[Imagem do WhatsApp de 2025-09-29 à(s) 18.55.37_164e771b.jpg]]
