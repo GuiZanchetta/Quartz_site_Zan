@@ -12,11 +12,11 @@ A living map of what's keeping me busy: artistic collaborations, research, writi
 
 ## 🎭 artistic projects & collaborations
 
-**Um Dia na Amazônia**: an immersive VR experience based on scientific data from the AmazonFACE project. The audience walks through a simulated Amazon rainforest with spatialized sound (ambisonics/binaural) and a full 24-hour cycle. Funded by PNAB (Política Nacional Aldir Blanc). *In development.*
+**[Um Dia na Amazônia](/Work/um-dia-na-amazonia)**: an immersive VR experience based on scientific data from the AmazonFACE project. The audience walks through a simulated Amazon rainforest with spatialized sound (ambisonics/binaural) and a full 24-hour cycle. Funded by PNAB (Política Nacional Aldir Blanc). *In development.*
 
-**Cantando F(r)estas / Singing in Between the Cracks**: telematic performance and living archives with [LUME Teatro](https://www.lumeteatro.com.br/) (Campinas) and IPEM, Ghent University. Real-time ambisonic transmission between the two cities.
+**[Cantando F(r)estas / Singing in Between the Cracks](/Work/cantando-frestas)**: telematic performance and living archives with [LUME Teatro](https://www.lumeteatro.com.br/) (Campinas) and IPEM, Ghent University. Real-time ambisonic transmission between the two cities.
 
-**Projeto P and MITSS**: interactive systems for improvisation at [NICS](https://www.nics.unicamp.br/). Projeto P with Stéphan Schaub and collaborators; MITSS (Mirror Telematic Sound Space) with flutist Cássia Carrascoza.
+**Projeto P and MITSS**: interactive systems for improvisation at [NICS](https://www.nics.unicamp.br/). Projeto P with Stéphan Schaub and collaborators; [MITSS (Mirror Telematic Sound Space)](/Work/mitss) with flutist and professor Cássia Carrascoza.
 
 **[RAD Lab](https://the-rad-lab.org/)**: Artistic residency at the Robotics, Automation, and Dance Lab (Amy LaViers). Research on the relationship between movement, emotion, and robotics applied to dance and performance.
 

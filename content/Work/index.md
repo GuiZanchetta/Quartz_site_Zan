@@ -6,6 +6,9 @@ Selected works in sound, movement, and technology.
 <div class="work-grid">
 <a class="work-card" href="/Work/technologies-of-the-body"><img src="/Work/images/technologies-of-the-body.jpg" alt="" loading="lazy"><strong>Technologies of the Body and Archives of Presence</strong><span>Immersive installation, Itaú Cultural, São Paulo, 2025–2026</span></a>
 <a class="work-card" href="/Work/o-segundo-dia"><img src="/Work/images/o-segundo-dia.jpg" alt="" loading="lazy"><strong>O Segundo Dia (Second Day)</strong><span>Voice-controlled game, in development, 2024–</span></a>
+<a class="work-card" href="/Work/cantando-frestas"><span class="work-card-text" aria-hidden="true">Cantando F(r)estas</span><strong>Cantando F(r)estas / Singing in Between the Cracks</strong><span>Telematic performance and living archive, 2025–</span></a>
+<a class="work-card" href="/Work/um-dia-na-amazonia"><span class="work-card-text" aria-hidden="true">Um Dia na Amazônia</span><strong>Um Dia na Amazônia</strong><span>Immersive VR experience, in development, 2025–</span></a>
+<a class="work-card" href="/Work/mitss"><span class="work-card-text" aria-hidden="true">MITSS</span><strong>MITSS: Mirror Telematic Sound Space</strong><span>Audiovisual performance system, 2026</span></a>
 <a class="work-card" href="/Work/mistura"><img src="/Work/images/mistura.jpg" alt="" loading="lazy"><strong>Mistura</strong><span>Interactive projection, SESC Pompéia, São Paulo, 2024</span></a>
 <a class="work-card" href="/Work/radio-olho-escuta"><img src="/Work/images/radio-olho-escuta.jpg" alt="" loading="lazy"><strong>RADIO-OLHO ESCUTA!</strong><span>Radio installation, Campinas Art Institute Gallery, 2023</span></a>
 <a class="work-card" href="/Work/interferencias"><img src="/Work/images/interferencias.jpg" alt="" loading="lazy"><strong>Interferências</strong><span>Dance, music, and multimedia, UNICAMP and SESC, 2022–2023</span></a>

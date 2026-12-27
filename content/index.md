@@ -11,7 +11,7 @@ Current work focuses on intangible heritage through emerging technologies. He is
 ## Recent
 
 - **Leonardo**, December 2026: [From Feedback Loops to Co-Creation: A Cybernetic Reading of Co-Creative Musical Systems](https://doi.org/10.1162/LEON.a.2807)
-- **Improfest UNICAMP**, December 2026: _Improvisação sobre MITSS_, with Cássia Carrascoza
+- **Improfest UNICAMP**, December 2026: _Improvisação sobre MITSS_, with flutist and professor Cássia Carrascoza
 - **NowNet Arts Conference Forum**, November 2026: panel and presentation with the Telematic Ensemble La Flauta
 
 ## Currently

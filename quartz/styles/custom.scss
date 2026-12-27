@@ -23,6 +23,23 @@
     border-radius: 5px;
   }
 
+  // Stands in for the picture of a work that has none yet.
+  .work-card-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4 / 3;
+    padding: 1rem;
+    box-sizing: border-box;
+    border-radius: 5px;
+    background: var(--lightgray);
+    color: var(--dark);
+    font-family: var(--headerFont);
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-align: center;
+  }
+
   strong {
     color: var(--dark);
   }
