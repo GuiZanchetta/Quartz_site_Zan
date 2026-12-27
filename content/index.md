@@ -1,6 +1,8 @@
 ---
 title: About Me
 ---
+![Guilherme Zanchetta speaking on stage about Music Information Retrieval](capa-palestra.jpg)
+
 # Guilherme Zanchetta
 is a Brazilian researcher and artist working on sound, heritage, movement, and technology.
 Current work focuses on intangible heritage through emerging technologies. He is a Research Fellow at LUME Teatro and a collaborator with IPEM, Ghent University on the FAPESP-FWO project “Singing in Between the Cracks” (Cantando F(r)estas), which explores XR and AI-mediated "living archives."
