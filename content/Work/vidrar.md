@@ -1,12 +1,14 @@
 ---
-title: "VRIDO"
+title: "VIDRAR"
 description: "Performance-installation, Casa de Vidro, Campinas, 2022"
+aliases:
+  - Work/vrido
 ---
 **Performance-installation, Casa de Vidro, Campinas** · 2022
 
-![VRIDO](Work/images/vrido.jpg)
+![VIDRAR](Work/images/vidrar.jpg)
 
-VRIDO experiments between dance and sound. It is a performance-installation by Anderson Kaltner, with the collaboration of Babi Fontana, Carol Gás, Victor Costa, Guilherme Zanchetta, and Mathias Reis.
+VIDRAR experiments between dance and sound. It is a performance-installation by Anderson Kaltner, with the collaboration of Babi Fontana, Carol Gás, Victor Costa, Guilherme Zanchetta, and Mathias Reis.
 
 ## Video
 

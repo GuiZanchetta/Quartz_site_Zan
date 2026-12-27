@@ -9,7 +9,7 @@ Selected works in sound, movement, and technology.
 <a class="work-card" href="/Work/mistura"><img src="/Work/images/mistura.jpg" alt="" loading="lazy"><strong>Mistura</strong><span>Interactive projection, SESC Pompéia, São Paulo, 2024</span></a>
 <a class="work-card" href="/Work/radio-olho-escuta"><img src="/Work/images/radio-olho-escuta.jpg" alt="" loading="lazy"><strong>RADIO-OLHO ESCUTA!</strong><span>Radio installation, Campinas Art Institute Gallery, 2023</span></a>
 <a class="work-card" href="/Work/interferencias"><img src="/Work/images/interferencias.jpg" alt="" loading="lazy"><strong>Interferências</strong><span>Dance, music, and multimedia, UNICAMP and SESC, 2022–2023</span></a>
-<a class="work-card" href="/Work/vrido"><img src="/Work/images/vrido.jpg" alt="" loading="lazy"><strong>VRIDO</strong><span>Performance-installation, Casa de Vidro, Campinas, 2022</span></a>
+<a class="work-card" href="/Work/vidrar"><img src="/Work/images/vidrar.jpg" alt="" loading="lazy"><strong>VIDRAR</strong><span>Performance-installation, Casa de Vidro, Campinas, 2022</span></a>
 <a class="work-card" href="/Work/panacea"><img src="/Work/images/panacea.jpg" alt="" loading="lazy"><strong>Panacea</strong><span>Radio art, Festival Sur Aural and Festival Tsonami, 2021–2022</span></a>
 <a class="work-card" href="/Work/polifonio"><img src="/Work/images/polifonio.jpg" alt="" loading="lazy"><strong>Polifônio Makes New Friends</strong><span>Interactive AR children's book, ProAC, 2022</span></a>
 <a class="work-card" href="/Work/jardim-das-cartas"><img src="/Work/images/jardim-das-cartas.jpg" alt="" loading="lazy"><strong>Jardim das Cartas</strong><span>Multimodal installation, Institute of Arts Gallery, Campinas, 2022</span></a>
