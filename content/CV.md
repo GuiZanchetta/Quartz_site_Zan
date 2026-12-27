@@ -6,93 +6,25 @@ tags:
 # Guilherme Zanchetta
 
 **Researcher, computer musician, and interactive systems developer**  
-Campinas, Brazil · zanchetta(at)nics.unicamp.br
-[Google Scholar](https://scholar.google.com.br/citations?user=NJKad1YAAAAJ) · [Lattes](http://lattes.cnpq.br/0453149874992573) · [ORCID](https://orcid.org/0000-0002-3669-3158)  
-
----
+Campinas, Brazil · zanchetta(at)nics.unicamp.br  
+[Google Scholar](https://scholar.google.com.br/citations?user=NJKad1YAAAAJ) · [Lattes](http://lattes.cnpq.br/0453149874992573) · [ORCID](https://orcid.org/0000-0002-3669-3158)
 
 ## Current positions
 
-- **Research Fellow (TT-4, FAPESP–FWO)**, _LUME Teatro (UNICAMP)_ with **IPEM, Ghent University** (2025–2027) 
-
-	- _Project:_ _Singing in between the cracks / Cantando F(r)estas_, XR/AI-mediated living archives for intangible heritage.  
-	
-
- - **Invited Visiting Researcher**, _NICS/UNICAMP_ (2025– )  
-    Data-driven listening environments and multimodal archives.
-    
-    
-- **Artist-in-Residence**, _Robotics Automation and Dance (RAD) Lab, USA_ (2024– )  
-    Symbolic representations for dance–robotic environments.
-    
-- **Game & audio developer**, _O Segundo Dia_ (2024– )  
-    São Paulo Arts Fund; showcased twice at Brasil Game Show.
-    
-
----
-
-## Professional experience
-
-- **Research Assistant (PCI–CNPq/MCTI)**, _CTI Renato Archer_, Campinas, BR (2025)  
-    Robotics and AI for control; **sonification of large-scale climatic datasets** for analysis and monitoring.  
-    _Funding:_ PCI – Programa de Capacitação Institucional (CNPq/MCTI).
-    
-- **Technical Staff**, _FILE – Electronic Language International Festival_ (2022)  
-    Liaison between **artists, curators, technicians, and education staff**; coordination of installation requirements, test plans, and on-site technical documentation to support exhibition delivery and educational activities.
-    
-
----
+- **Research Fellow (FAPESP TT-4)**, LUME Teatro, UNICAMP, with IPEM, Ghent University (2025–2027)  
+  _Cantando F(r)estas / Singing in Between the Cracks_ (FAPESP–FWO): XR/AI-mediated living archives and thesaurus-mediated access to intangible sonic heritage.
+- **Invited Visiting Researcher**, NICS, UNICAMP (2025– )  
+  Data-driven listening environments and multimodal archives.
+- **Artist-in-Residence**, Robotics, Automation and Dance (RAD) Lab, USA (2024– )  
+  Symbolic representations for dance–robotic environments.
+- **Game and audio developer**, _O Segundo Dia_ (2024– )  
+  São Paulo Arts Fund; showcased twice at Brasil Game Show.
 
 ## Education
 
 - **MA in Music Technology (Sound, Music and Computer Music Studies)**, UNICAMP, 2024  
-    _Dissertation:_ _Arte Arquivística Sonora: Enxame_ (NICS/UNICAMP).  
-    Supervisor: Stephan Schaub. 
-    Research internship at **IRCAM–ISMM**.  
-    Funding: CAPES + Arts Institute (fieldwork).
-    
-- **BA in New Media**, UNICAMP, 2022  
-    Focus on sound/digital arts.
-    
-
----
-
-## Certificates & training
-
-- **Real-Time Audio Signal Processing in Faust**, Kadenze/Stanford Online (completed)  
-    Functional audio stream language; effects/synths; exportable DSP engines.
-    
-- **Markus Noisternig Spatial Audio Winter School, Intensive course**, 35 hours
-    Modules on ambisonics/spatialization and networked audio. _(Participant; also supported session setup with Markus Noisternig.)
-
----
-
-## Research & artistic focus
-
-- Spatial audio; binaural and ambisonic workflows; corpus-based and concatenative methods (MuBu/CataRT).
-    
-- Thesauri/controlled vocabularies for sound; FAIR/RDF metadata; ontology alignment for heritage preservation.
-
-- Sensor-based interaction (IMUs, depth cameras, CO₂, LED arrays) via OSC/UDP.
-    
-- Research-creation validated through studio listening, workshops, and performances.
-- Digital systems for sound and movement artists.
----
-
-## Selected projects & residencies (recent)
-
-- **Cantando F(r)estas** (LUME + IPEM): XR/AI living archives; thesaurus-mediated access to intangible sonic heritage.
-    
-- **RAD Lab Group-AiR (USA):** symbolic systems for dance-robotic environments.
-    
-- **Choreographic Coding Lab**, São Paulo (USP + Goethe-Institut, 2024); Belo Horizonte (UEMG, 2025).
-    
-- **Corpo Sonoro Expandido** (FAPESP, 2023–2024): research associate and co-creator.
-    
-- **SESC Campinas, “Impulsos – Movimento, Som e Tecnologia”** (2023): workshop/performance on embodied sonification.
-    
-
----
+  Dissertation: _Arte Arquivística Sonora: Enxame_. Supervisor: Stéphan Schaub. Research internship at IRCAM–ISMM. Funding: CAPES and Arts Institute.
+- **BA in New Media (Midialogia)**, UNICAMP, 2022
 
 ## Publications & conferences
 
@@ -123,57 +55,40 @@ Campinas, Brazil · zanchetta(at)nics.unicamp.br
 - **XII Seminário Nacional do Centro de Memória**, UNICAMP, July: _Arte Arquivística Sonora: impulso arquivístico, escuta e ferramentas computacionais_, oral presentation.
 - **_Five Elements_**, by Cássia Carrascoza and Mikhail Malt, IRCAM concert at UCSB, Santa Barbara, June: developer of the audiovisual system.
 
----
+## Professional experience
+
+- **Research Assistant (PCI–CNPq/MCTI)**, CTI Renato Archer, Campinas (2025)  
+  Robotics and AI for control; sonification of large-scale climatic datasets.
+- **Technical Staff**, FILE, Electronic Language International Festival, São Paulo (2022)  
+  Liaison between artists, curators, technicians, and education staff; installation requirements, test plans, and on-site documentation.
+
+## Selected projects
+
+- **Choreographic Coding Lab**, São Paulo (USP + Goethe-Institut, 2024) and Belo Horizonte (UEMG, 2025). Ongoing technology transfer with Motion Bank: containerized annotation systems (Kubernetes, Docker).
+- **Corpo Sonoro Expandido** (FAPESP, 2023–2024): research associate and co-creator.
+- **Impulsos: Movimento, Som e Tecnologia**, SESC Campinas (2023): workshop and performance on embodied sonification.
+- **Thesaurus for audiovisual preservation**, with J. A. Mannis and Associação Brasileira de Preservação Audiovisual: controlled vocabulary aligned with PBCore/EBUCore and sound-oriented ontologies.
+
+See the [portfolio](/Work/) for artistic works.
+
+## Teaching
+
+- **Computational Creation** (short course), Conservatório de Tatuí, 2024, with Danilo Rossetti, Cássia Carrascoza, and Vitor Kisil
+- **Teaching Assistant, Computer Music**, FEEC, UNICAMP, 2024
+- **Teaching Assistant, Musical Composition with Computational Supports**, Institute of Arts, UNICAMP, 2022–2023
+
+## Service
+
+- **Scientific Chair**, Brazilian Symposium on Computer Music (SBCM 2025)
+- **Member**, Special Commission on Computer Music (CECM), Brazilian Computer Society (SBC)
+
+## Training
+
+- **IRCAM Winter School**, spatial audio and networked audio, 35 hours; also technical support for Markus Noisternig's session
+- **Real-Time Audio Signal Processing in Faust**, Kadenze/Stanford Online
 
 ## Technical skills
 
-**Programming:** Python; JavaScript; C++; Max/MSP; Pure Data; TouchDesigner; Unreal Engine (Blueprints); Arduino/ESP32; AutoHotkey; Git; LaTeX; OSC/UDP  
-**Spatial & corpus tools:** binaural & ambisonics (SPAT - HOA); MuBu/CataRT; feature-extraction pipelines; FAIR/RDF dataset curation; Faust  
-**Sensing & hardware:** Xsens DOT; OAK-D; IMU/CO₂; LED WS2812; PCB prototyping; motion capture (Captury, Qualisys)
-
----
-
-## Teaching & workshops
-
-- **Teaching Assistant, Musical Composition with Computational Supports** (_Institute of Arts/UNICAMP_), **2022–2023**  
-    Lab coordination; analysis and composition with computational support; assessment support.
-    
-- **Teaching Assistant, Computer Music** (_FEEC/UNICAMP_), **2024**  
-    Practical exercises; Max/Pd–Python integration; interdisciplinary projects in Electrical Engineering.
-    
-- **Computational Creation (short course)**, _Conservatório de Tatuí_, **2024**, **co-taught with Danilo Rossetti, Cássia Carrascoza, and Vitor Kisil**  
-    Audiovisual creation techniques; technological resources in performance.
-    
-- Interfaces for gesture and sound (SESC; university workshops); mentorships in multimodal interaction and archival sound description (controlled vocabularies; OSC-based systems).
-    
-
----
-
-## Service & leadership
-
-- **Scientific Chair / Committee, Brazilian Symposium on Computer Music (SBCM 2025).**
-    
-- **Member, Special Commission on Computer Music (CECM), Brazilian Computer Society (SBC).**
-    
-
----
-
-## Academic & technical collaboration
-
-- **Winter School (IRCAM / Markus Noisternig):** technical support for ambisonic workflows and spatialization.
-    
-- **With J. A. Mannis & Associação Brasileira de Preservação Audiovisual:** design of a **thesaurus/controlled vocabulary** for audiovisual preservation; alignment across PBCore/EBUCore and sound-oriented ontologies.
-    
-- **Motion Bank / CCL:** technology transfer in progress, containerized **annotation systems** using **Kubernetes** and **Docker** (reproducible deployment, versioned datasets, documentation).
-
----
-
-## Grants & awards
-
-- **FAPESP TT-4**, LUME Teatro / IPEM-Ghent (2025–2027)
-    
-- **PCI – CNPq/MCTI**, Research Assistant, CTI Renato Archer (2025)
-    
-- **FAPESP Research Support**, _Corpo Sonoro Expandido_ (2023–2024)
-    
-- **CAPES**, Master’s funding; **CAPES + Arts Institute**, fieldwork/IRCAM internship support
+**Programming:** Python, JavaScript, C++, Max/MSP, Pure Data, TouchDesigner, Unreal Engine (Blueprints), Arduino/ESP32, Faust, Git, LaTeX, OSC/UDP  
+**Spatial and corpus tools:** binaural and ambisonics (SPAT, HOA), MuBu/CataRT, feature-extraction pipelines, FAIR/RDF dataset curation  
+**Sensing and hardware:** Xsens DOT, OAK-D, IMU/CO₂, LED WS2812, PCB prototyping, motion capture (Captury, Qualisys)

@@ -1,0 +1,25 @@
+---
+title: Portfolio
+---
+Selected works in sound, movement, and technology.
+
+<div class="work-grid">
+<a class="work-card" href="/Work/technologies-of-the-body"><img src="/Work/images/technologies-of-the-body.jpg" alt="" loading="lazy"><strong>Technologies of the Body and Archives of Presence</strong><span>Immersive installation, Itaú Cultural, São Paulo, 2025–2026</span></a>
+<a class="work-card" href="/Work/o-segundo-dia"><img src="/Work/images/o-segundo-dia.jpg" alt="" loading="lazy"><strong>O Segundo Dia (Second Day)</strong><span>Voice-controlled game, in development, 2024–</span></a>
+<a class="work-card" href="/Work/mistura"><img src="/Work/images/mistura.jpg" alt="" loading="lazy"><strong>Mistura</strong><span>Interactive projection, SESC Pompéia, São Paulo, 2024</span></a>
+<a class="work-card" href="/Work/radio-olho-escuta"><img src="/Work/images/radio-olho-escuta.jpg" alt="" loading="lazy"><strong>RADIO-OLHO ESCUTA!</strong><span>Radio installation, Campinas Art Institute Gallery, 2023</span></a>
+<a class="work-card" href="/Work/interferencias"><img src="/Work/images/interferencias.jpg" alt="" loading="lazy"><strong>Interferências</strong><span>Dance, music, and multimedia, UNICAMP and SESC, 2022–2023</span></a>
+<a class="work-card" href="/Work/vrido"><img src="/Work/images/vrido.jpg" alt="" loading="lazy"><strong>VRIDO</strong><span>Performance-installation, Casa de Vidro, Campinas, 2022</span></a>
+<a class="work-card" href="/Work/panacea"><img src="/Work/images/panacea.jpg" alt="" loading="lazy"><strong>Panacea</strong><span>Radio art, Festival Sur Aural and Festival Tsonami, 2021–2022</span></a>
+<a class="work-card" href="/Work/polifonio"><img src="/Work/images/polifonio.jpg" alt="" loading="lazy"><strong>Polifônio Makes New Friends</strong><span>Interactive AR children's book, ProAC, 2022</span></a>
+<a class="work-card" href="/Work/jardim-das-cartas"><img src="/Work/images/jardim-das-cartas.jpg" alt="" loading="lazy"><strong>Jardim das Cartas</strong><span>Multimodal installation, Institute of Arts Gallery, Campinas, 2022</span></a>
+<a class="work-card" href="/Work/na-vigilia-de-luzes-artificiais"><img src="/Work/images/na-vigilia-de-luzes-artificiais.jpg" alt="" loading="lazy"><strong>Na Vigília de Luzes Artificiais</strong><span>Video art, Backslash Lit, 2021</span></a>
+<a class="work-card" href="/Work/radioimaginaria"><img src="/Work/images/radioimaginaria.jpg" alt="" loading="lazy"><strong>RadioImaginária</strong><span>Radio art, SomaRumor II, 2021</span></a>
+<a class="work-card" href="/Work/caravelas"><img src="/Work/images/caravelas.jpg" alt="" loading="lazy"><strong>Caravelas</strong><span>Expanded literature, Editacuja, 2021</span></a>
+<a class="work-card" href="/Work/radio-como-arte"><img src="/Work/images/radio-como-arte.jpg" alt="" loading="lazy"><strong>Rádio como Arte, Arte como Rádio</strong><span>Collaborative piece, IdEA, UNICAMP, 2020</span></a>
+<a class="work-card" href="/Work/infracta"><img src="/Work/images/infracta.jpg" alt="" loading="lazy"><strong>InFracta</strong><span>Dance, music, and new media, UNICAMP, UbiMus and ICMC, 2020–2021</span></a>
+<a class="work-card" href="/Work/pontos-g"><img src="/Work/images/pontos-g.jpg" alt="" loading="lazy"><strong>Pontos-G</strong><span>Interactive installation, ARTECH, Braga, 2019–2021</span></a>
+<a class="work-card" href="/Work/firma-o-ponto"><img src="/Work/images/firma-o-ponto.jpg" alt="" loading="lazy"><strong>Firma o Ponto, Filho de Fé</strong><span>Short documentary, sound recording and mixing, 2019</span></a>
+</div>
+
+[Download the portfolio as PDF](/Zanchetta-Portfolio.pdf)

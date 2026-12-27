@@ -16,14 +16,7 @@ Current work focuses on intangible heritage through emerging technologies. He is
 
 ## Currently
 
-- Research Fellow at LUME Teatro, UNICAMP (https://www.lumeteatro.com.br/), working on _Cantando F(r)estas / Singing in Between the Cracks_ with IPEM, Ghent University
-	
--  an artist-in-residence at the Robotics, Automation and Dance Lab (https://the-rad-lab.org/)
-
-
- 
- - Developer at the voice-driven game O Segundo Dia  (https://store.steampowered.com/app/3392390/O_segundo_dia/)
-
-
- 
- - Invited Researcher at NICS (https://www.nics.unicamp.br/)
+- Research Fellow at [LUME Teatro](https://www.lumeteatro.com.br/), UNICAMP, working on _Cantando F(r)estas / Singing in Between the Cracks_ with IPEM, Ghent University
+- Artist-in-residence at the [Robotics, Automation and Dance Lab](https://the-rad-lab.org/)
+- Developer of the voice-driven game [O Segundo Dia](https://store.steampowered.com/app/3392390/O_segundo_dia/)
+- Invited Researcher at [NICS](https://www.nics.unicamp.br/), UNICAMP

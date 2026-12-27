@@ -1,3 +1,44 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  background: none !important;
+
+  img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 5px;
+  }
+
+  strong {
+    color: var(--dark);
+  }
+
+  span {
+    color: var(--darkgray);
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+}
+
+// The gallery replaces the automatic list of pages in the portfolio folder.
+body[data-slug="Work/index"] .page-listing {
+  display: none;
+}
+
+body[data-slug^="Work/"] .content-meta {
+  display: none;
+}

@@ -4,9 +4,9 @@ draft: false
 tags:
 ---
 
-# what i'm working right now
+# What I'm working on right now
 
-A living map of what's keeping me busy  artistic collaborations, research, writing, and ongoing experiments.
+A living map of what's keeping me busy: artistic collaborations, research, writing, and ongoing experiments.
 
 ---
 
@@ -14,15 +14,15 @@ A living map of what's keeping me busy  artistic collaborations, research, writi
 
 **Um Dia na Amazônia**: an immersive VR experience based on scientific data from the AmazonFACE project. The audience walks through a simulated Amazon rainforest with spatialized sound (ambisonics/binaural) and a full 24-hour cycle. Funded by PNAB (Política Nacional Aldir Blanc). *In development.*
 
-**Cantando F(r)estas / Singing in Between the Cracks**: telematic performance and living archives with LUME Teatro (Campinas) and IPEM, Ghent University. Real-time ambisonic transmission between the two cities.
+**Cantando F(r)estas / Singing in Between the Cracks**: telematic performance and living archives with [LUME Teatro](https://www.lumeteatro.com.br/) (Campinas) and IPEM, Ghent University. Real-time ambisonic transmission between the two cities.
 
-**Projeto P and MITSS**: interactive systems for improvisation at NICS. Projeto P with Stéphan Schaub and collaborators; MITSS (Mirror Telematic Sound Space) with flutist Cássia Carrascoza.
+**Projeto P and MITSS**: interactive systems for improvisation at [NICS](https://www.nics.unicamp.br/). Projeto P with Stéphan Schaub and collaborators; MITSS (Mirror Telematic Sound Space) with flutist Cássia Carrascoza.
 
-**RAD Lab**: Artistic residency at the Robotics, Automation, and Dance Lab (Amy Laviers). Research on the relationship between movement, emotion, and robotics applied to dance and performance.
+**[RAD Lab](https://the-rad-lab.org/)**: Artistic residency at the Robotics, Automation, and Dance Lab (Amy LaViers). Research on the relationship between movement, emotion, and robotics applied to dance and performance.
 
 **ERIS**: Computer Music group at NICS (still taking shape)
 
-**O Segundo Dia**: Game in development. Exploring sound design and game mechanics for voice interaction.
+**[O Segundo Dia](https://store.steampowered.com/app/3392390/O_segundo_dia/)**: Game in development. Exploring sound design and game mechanics for voice interaction.
 
 **Polifônio**: An interactive AR children's book
 
@@ -31,9 +31,9 @@ A living map of what's keeping me busy  artistic collaborations, research, writi
 
 ## 📝 writing & research
 
-**Variável**: article and dossier on the trajectory of Artemis Moroni works of art at the intersection with technology. Two parts: conceptual introduction + works dossier.
+**Variável**: article and dossier on the trajectory of Artemis Moroni, whose works sit at the intersection of art and technology. Two parts: conceptual introduction + works dossier.
 
-**NICS / UNICAMP**: Research at the Núcleo Interdisciplinar de Comunicação Sonora. Active sub-projects include Projeto P and Estúdio do NICS. With Stephan Schaub.
+**NICS / UNICAMP**: Research at the Núcleo Interdisciplinar de Comunicação Sonora. Active sub-projects include Projeto P and Estúdio do NICS. With Stéphan Schaub.
 
 **Articles in progress**: sound archives in theatre; archival sound art and queer archives; estimating instrument range and dynamics in real time for hybrid performance.
 
@@ -43,7 +43,7 @@ A living map of what's keeping me busy  artistic collaborations, research, writi
 
 ## 📚 learning & practice
 
-**MAX**: Continued exploration of Max/MSP.
+**Max**: Continued exploration of Max/MSP.
 
 **JUCE**: Audio software and plugin development in C++.
 
