@@ -45,6 +45,10 @@ A living map of what's keeping me busy  artistic collaborations, research, writi
 
 **MAX**: Continued exploration of Max/MSP.
 
+**JUCE**: Audio software and plugin development in C++.
+
+**Partiels**: IRCAM's software for sound analysis and annotation.
+
 
 ---
 

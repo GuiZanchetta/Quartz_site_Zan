@@ -13,6 +13,8 @@ Current work focuses on intangible heritage through emerging technologies. He is
 - **NowNet Arts Conference Forum**, November 2026: panel and presentation with the Telematic Ensemble La Flauta
 
 ## Currently
+
+- Research Fellow at LUME Teatro, UNICAMP (https://www.lumeteatro.com.br/), working on _Cantando F(r)estas / Singing in Between the Cracks_ with IPEM, Ghent University
 	
 -  an artist-in-residence at the Robotics, Automation and Dance Lab (https://the-rad-lab.org/)
 
