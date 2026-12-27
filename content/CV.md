@@ -53,7 +53,7 @@ Campinas, Brazil · zanchetta(at)nics.unicamp.br
 - **III Dança em Redes**, UNICAMP, November: _A Grandeza que habita nos pequenos detalhes_, _Projeto P_, _Abwesencia_ and _Workshop Imagem dançada_.
 - **EuroMAC 11**, September: _Life as an invitation to listen: Hildegard Westerkamp's Whisper Study_, with S. Schaub.
 - **XII Seminário Nacional do Centro de Memória**, UNICAMP, July: _Arte Arquivística Sonora: impulso arquivístico, escuta e ferramentas computacionais_, oral presentation.
-- **_Five Elements_**, by flutist and professor Cássia Carrascoza and Mikhail Malt, IRCAM concert at UCSB, Santa Barbara, June: developer of the audiovisual system.
+- **[_Five Elements_](/Work/five-elements)**, by flutist and professor Cássia Carrascoza and Mikhail Malt, IRCAM concert at UCSB, Santa Barbara, June: developer of the audiovisual system.
 
 ## Professional experience
 
@@ -73,7 +73,7 @@ See the [portfolio](/Work/) for artistic works.
 
 ## Teaching
 
-- **Computational Creation** (short course), Conservatório de Tatuí, 2024, with Danilo Rossetti, flutist and professor Cássia Carrascoza, and Vitor Kisil
+- **Audiovisual Creativity for Musicians** (48-hour course), Conservatório de Tatuí, 2024, with Danilo Rossetti, flutist and professor Cássia Carrascoza, and Vitor Kisil
 - **Teaching Assistant, Computer Music**, FEEC, UNICAMP, 2024
 - **Teaching Assistant, Musical Composition with Computational Supports**, Institute of Arts, UNICAMP, 2022–2023
 
