@@ -59,3 +59,11 @@ body[data-slug="Work/index"] .page-listing {
 body[data-slug^="Work/"] .content-meta {
   display: none;
 }
+
+.instagram-embed {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: 780px;
+  border: 0;
+}
