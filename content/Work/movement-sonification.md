@@ -6,7 +6,9 @@ description: "Interactive dance and sound session, Casa do Pavão, 2026"
 
 A public session from the movement sonification research of dancer Isadora Alonso, advised by Daniela Gatti. Through playful dynamics, participants of all ages perceived dance and music through objects, with no dance experience required.
 
-Two free sessions were held at Casa do Pavão on April 11, 2026, with the collaboration of Guilherme Zanchetta.
+Two free sessions were held at Casa do Pavão on April 11, 2026.
+
+Guilherme developed the sonification software.
 
 ## On Instagram
 

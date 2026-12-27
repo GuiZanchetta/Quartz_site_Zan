@@ -6,7 +6,7 @@ description: "Telematic music, Telematic Ensemble La Flauta, 2026"
 
 A composition for the Telematic Ensemble La Flauta, a group at the University of São Paulo that explores networked performance between musicians in different places. The project is coordinated by flutist and professor Cássia Carrascoza.
 
-Guilherme develops graphic patches in TouchDesigner for the ensemble. Each patch proposes a visual space of interaction, designed together with the creative dynamics of the group.
+Guilherme created the graphic patches in TouchDesigner. Each patch proposes a visual space of interaction, designed together with the creative dynamics of the group.
 
 **Ensemble:** Larissa Moraes, Lucas Herrera, Igor Souza Lima, Julio Correa, Jonathan Morais, and Orlando Miotto  
 **With:** Marcus Bastos, Guilherme Zanchetta, Charles K. Neimog, and Tatiana Catanzaro
