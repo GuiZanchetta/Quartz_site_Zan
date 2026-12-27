@@ -12,40 +12,40 @@ A living map of what's keeping me busy  artistic collaborations, research, writi
 
 ## 🎭 artistic projects & collaborations
 
-**Um Dia na Amazônia** - An immersive VR experience based on scientific data from the AmazonFACE project. The audience walks through a simulated Amazon rainforest with spatialized sound (ambisonics/binaural) and a full 24-hour cycle. Funded by PNAB. *Just approved — development starting now.*
+**Um Dia na Amazônia**: an immersive VR experience based on scientific data from the AmazonFACE project. The audience walks through a simulated Amazon rainforest with spatialized sound (ambisonics/binaural) and a full 24-hour cycle. Funded by PNAB (Política Nacional Aldir Blanc). *In development.*
 
-**Lume Ghent** — Remote/telematic performance collaboration with artists in Ghent, Belgium and Lume Teatro in Campinas. Working with Sonobus and Reaper for real-time audio. 
+**Cantando F(r)estas / Singing in Between the Cracks**: telematic performance and living archives with LUME Teatro (Campinas) and IPEM, Ghent University. Real-time ambisonic transmission between the two cities.
 
-**RAD Lab** — Artistic residency at the Robotics, Automation, and Dance Lab (Amy Laviers). Research on the relationship between movement, emotion, and robotics applied to dance and performance.
+**Projeto P and MITSS**: interactive systems for improvisation at NICS. Projeto P with Stéphan Schaub and collaborators; MITSS (Mirror Telematic Sound Space) with flutist Cássia Carrascoza.
 
-**ERIS** — Computer Music group at NICS (still taking shape)
+**RAD Lab**: Artistic residency at the Robotics, Automation, and Dance Lab (Amy Laviers). Research on the relationship between movement, emotion, and robotics applied to dance and performance.
 
-**O Segundo Dia** — Game in development. Exploring sound design and game mechanics for voice interaction.
+**ERIS**: Computer Music group at NICS (still taking shape)
 
-**Polifônio** — A interactive children book
+**O Segundo Dia**: Game in development. Exploring sound design and game mechanics for voice interaction.
 
-**CCL** — Ongoing collaboration/research with CCL..
+**Polifônio**: An interactive AR children's book
+
 
 ---
 
 ## 📝 writing & research
 
-**Variável** — Article and dossier on the trajectory  of Artemis Moroni works of art at the intersection with technology. Two parts: conceptual introduction + works dossier.
+**Variável**: article and dossier on the trajectory of Artemis Moroni works of art at the intersection with technology. Two parts: conceptual introduction + works dossier.
 
-**NICS / UNICAMP** — Research at the Núcleo Interdisciplinar de Comunicação Sonora. Active sub-projects include Projeto P, Estúdio do NICS, and a Whisper study. With Stephan Schaub.
+**NICS / UNICAMP**: Research at the Núcleo Interdisciplinar de Comunicação Sonora. Active sub-projects include Projeto P and Estúdio do NICS. With Stephan Schaub.
 
-**SBCM** — Ongoing research involvement.
+**Articles in progress**: sound archives in theatre; archival sound art and queer archives; estimating instrument range and dynamics in real time for hybrid performance.
+
+**SBCM**: Ongoing research involvement.
 
 ---
 
 ## 📚 learning & practice
 
+**MAX**: Continued exploration of Max/MSP.
 
-
-**MAX** — Continued exploration of Max/MSP.
-
-**Grupo de Estudos — Mário de Andrade** — Reading and discussion group.
 
 ---
 
-*Last updated: April 2026*
+*Last updated: December 2026*
